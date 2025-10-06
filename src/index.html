@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap w/ Vite</title>
+    <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg">
+            <a class="navbar-brand h3-text fw-medium" href="#">nuvosa</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mx-5 me-auto mb-2 mb-lg-0 gap-lg-5">
+                    <li class="nav-item">
+                        <a class="nav-link active h4-text" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active h4-text" aria-current="page" href="#">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active h4-text" aria-current="page" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active h4-text" aria-current="page" href="#">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active h4-text" aria-current="page" href="#">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-item">
+                    <div class="input-group h-100">
+                        <input
+                            class="bg-transparent border border-black rounded-1 p-2 color-black text-center me-2 h4-text"
+                            type="text" placeholder="Let's Talk">
+                        <button class="btn btn-primary custom-yellow border-0 rounded-1">
+                            <img class="h 1" src="./public/assets/svg/search.svg" alt="search-icon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <section class="container-fluid">
+        <div class="hero row align-items-center">
+            <div class="hero-text pb-4 col-12 col-md-7">
+                <h1 class="fw-bold">Increase your web traffic with our
+                    <img src="./public/assets/images/expert.png" alt="expert-image">
+                </h1>
+
+                <p class="hero-para">It is a long established fact that a reader will be distracted by the readable
+                    content
+                    of a page when It is a long .It is a long established fact that a reader will be distracted by the
+                    readable content of a
+                    is simply. It is a long established fact that a reader will be distracted.</p>
+
+                <div class="get-started-container d-flex justify-space-between align-items-center gap-4">
+                    <div class="input-group h-100 gap-4">
+                        <button type="button" class="btn btn-primary custom-yellow border-0 h4-text rounded-2">Get
+                            Started</button>
+                        <div class="youtube-btn">
+                            <img class="w-75" src="./public/assets/images/youtube.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image d-flex flex-column justify-content-end col-12 col-md-5">
+                <img class="girl-img" src="./public/assets/images/hero.webp" alt="girl-image">
+
+                <div class="team-member-outer-container d-flex flex-column align-items-center">
+                    <h3>Our Creative Team</h3>
+                    <div class="team-member-container d-flex pb-2">
+                        <div class="team-member1">
+                            <img src="./public/assets/svg/team/Ellipse 15.svg" alt="mem1">
+                        </div>
+                        <div class="team-member2">
+                            <img src="./public/assets/svg/team/Ellipse 16.svg" alt="mem2">
+
+                        </div>
+                        <div class="team-member3">
+                            <img src="./public/assets/svg/team/Ellipse 17.svg" alt="mem3">
+
+                        </div>
+                        <div class="team-member4">
+                            <img src="./public/assets/svg/team/Ellipse 18.svg" alt="mem4">
+                        </div>
+
+                        <div class="add-team-member">
+                            <img src="./public/assets/svg/team/+.svg" alt="add">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container-fluid py-5">
+        <div class="function-container row">
+            <div class="col-md-4 mb-3 mb-sm-0">
+                <div class="card border-0">
+                    <div class="card-body function-box">
+                        <div class="function-box-heading">
+                            <img src="./public/assets/svg/functions/message.svg" alt="message">
+                            <h3 class="align-self-center" class="">Social Media Management</h3>
+                        </div>
+                        <p class="pt-4 pb-4">It is a long established fact that a reader will be distracted by the
+                            readable
+                            content .It is
+                            a long
+                            established fact that .</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3 mb-sm-0">
+                <div class="card border-0">
+                    <div class="card-body function-box">
+                        <div class="function-box-heading">
+                            <img src="./public/assets/svg/functions/file.svg" alt="file">
+                            <h3 class="align-self-center">Email Marketing</h3>
+                        </div>
+                        <p class="pt-4 pb-4">It is a long established fact that a reader will be distracted by the
+                            readable
+                            content .It is
+                            a long
+                            established fact that .</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3 mb-sm-0">
+                <div class="card border-0">
+                    <div class="card-body function-box">
+                        <div class="function-box-heading">
+                            <img src="./public/assets/svg/functions/barChart.svg" alt="bar-chart">
+                            <h3 class="align-self-center">SEO Management</h3>
+                        </div>
+                        <p class="pt-4 pb-4">It is a long established fact that a reader will be distracted by the
+                            readable
+                            content .It is
+                            a long
+                            established fact that .</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid py-5">
+        <div class="optimize-outer-container">
+            <h2>Optimizing your <span class="text-color-purple">Website</span></h2>
+            <p class="w-50 pb-4">It is a long established fact that a reader will be distracted by the readable content
+                of a
+                page when It is a
+                long.</p>
+
+            <div class="row optimize-container">
+                <div class="col-lg-3">
+                    <div class="card border-0">
+                        <div class="card-body optimize-box">
+                            <img src="./public/assets/svg/optimize/search (1).svg" alt="search">
+                            <h4>Keyword Research</h4>
+                            <p>It is a long established fact that a reader will be distracted by the It is a long
+                                established .
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="card border-0">
+                        <div class="card-body optimize-box">
+                            <img src="./public/assets/svg/optimize/content-management 1 (2).svg"
+                                alt="content-optimization">
+                            <h4>Content Optimisation</h4>
+                            <p>It is a long established fact that a reader will be distracted by the It is a long
+                                established .</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="card border-0">
+                        <div class="card-body optimize-box">
+                            <img src="./public/assets/svg/optimize/target.svg" alt="target">
+                            <h4>Target Analysis</h4>
+                            <p>It is a long established fact that a reader will be distracted by the It is a long
+                                established .</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="card border-0">
+                        <div class="card-body optimize-box">
+                            <img src="./public/assets/svg/optimize/like (1) 1.svg" alt="like">
+                            <h4>Continous Testing</h4>
+                            <p>It is a long established fact that a reader will be distracted by the It is a long
+                                established .</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="business-outer-solution">
+        <div class="container-fluid py-5">
+            <div class="business-solution row p-4">
+                <div class="business-solution-content col-12 col-md-6">
+                    <h2>Perfect Solution For Your <span class="text-color-purple">Business</span></h2>
+                    <p>It is a long established fact that a reader will be distracted by the It is a long established .t
+                        is a
+                        long established fact that a reader will be distracted by the readable content of .</p>
+
+                    <button class="btn btn-primary learn-more h4-text custom-yellow border-0 ">
+                        Learn More
+                    </button>
+                </div>
+                <div class="business-solution-image col-12 col-md-6 align-items-center">
+                    <img class="img-fluid d-none d-md-flex" src="./public/assets/images/macbook.png" alt="macbook">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row qualities-container g-4 px-5 d-flex justify-content-center">
+            <div class="quality-box col-12 col-md-3">
+                <div class="card border-0">
+                    <div class="card-body">
+                        <img src="./public/assets/svg/qualities/grow.svg" alt="grow">
+                        <h4>Grow Your Business</h4>
+                        <p>It is a long established fact that a reader will be distracted by.</p>
+                        <a class="fw-normal" href="/">Read More...</a>
+                    </div>
+                </div>
+            </div>
+            <div class="quality-box col-12 col-md-3">
+                <div class="card border-0">
+                    <div class="card-body">
+                        <img src="./public/assets/svg/qualities/Lightning.svg" alt="Lightning">
+                        <h4>Get Quality leads</h4>
+                        <p>It is a long established fact that a reader will be distracted by.</p>
+                        <a href="/">Read More...</a>
+                    </div>
+                </div>
+            </div>
+            <div class="quality-box col-12 col-md-3">
+                <div class="card border-0">
+                    <div class="card-body">
+                        <img src="./public/assets/svg/qualities/tag.svg" alt="tag">
+                        <h4>Drive more sales</h4>
+                        <p>It is a long established fact that a reader will be distracted by.</p>
+                        <a href="/">Read More...</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="choose-us-outer-container">
+        <div class="container-fluid py-5">
+            <div class="choose-us-container mx-4">
+                <h2>Why you should <span class="text-color-purple">Choose us</span></h2>
+                <p class="header-p">It is a long established fact that a reader will be distracted by the readable content .It is a long
+                    established fact that a reader .It is a long established fact that a reader will be .</p>
+
+                <div class="choose-us-card-box row justify-content-center">
+                    <div class="col-12 col-md-3 col-sm-4">
+                        <div class="card border-0 h-100">
+                            <div class="card-body d-flex flex-column">
+
+                                <div class="text-center">
+                                    <img class="img-fluid my-5" src="./public/assets/images/choose-us/one.png"
+                                        alt="one">
+                                </div>
+
+                                <h4>See optimization</h4>
+                                <p class="py-3">It is a long established fact that a reader will be distracted by. It is
+                                    a
+                                    long established.</p>
+                                <a href="#"
+                                    class="btn btn-primary custom-yellow border-0 h4-text">Learn
+                                    more</a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-3 col-sm-4">
+                        <div class="card border-0 h-100">
+                            <div class="card-body d-flex flex-column">
+
+                                <div class="text-center">
+                                    <img class="img-fluid my-5" src="./public/assets/images/choose-us/two.png"
+                                        alt="two">
+                                </div>
+
+                                <h4>Keyword Research</h4>
+                                <p class="py-3">It is a long established fact that a reader will be distracted by. It is
+                                    a
+                                    long established.</p>
+                                <a href="#"
+                                    class="btn btn-primary custom-yellow border-0 h4-text">Learn
+                                    more</a>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-3 col-sm-4">
+                        <div class="card border-0 h-100">
+                            <div class="card-body d-flex flex-column">
+
+                                <div class="text-center">
+                                    <img class="img-fluid my-5" src="./public/assets/images/choose-us/three.png"
+                                        alt="three">
+                                </div>
+
+                                <h4>Social Marketing</h4>
+                                <p class="py-3">It is a long established fact that a reader will be distracted by. It is
+                                    a
+                                    long established.</p>
+                                <a href="#"
+                                    class="btn btn-primary custom-yellow border-0 h4-text">Learn
+                                    more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="container-fluid py-5">
+        <div class="seo-container row">
+            <div class="seo-image-box col-12 col-lg-6 d-flex align-items-center justify-content-center">
+                <img class="img-fluid d-none d-lg-flex" src="./public/assets/images/seo.png" alt="">
+            </div>
+            <div class="seo-content-box col-12 col-lg-6">
+                <h2 class="text-capitalize">You make ask what
+                    SEO & why do you <span class="text-color-purple"> need it? </span> </h2>
+                <p>It is a long established fact that a reader will be distracted by the readable content .It is a long
+                    established fact that a reader .It is a long.</p>
+
+                <div class="seo-content-card-box p-4 ">
+                    <div class="seo-card d-flex align-items-center gap-4 ps-4">
+                        <img src="./public/assets/svg/seo/seo1.svg" alt="seo1">
+                        <div class="seo-card-text">
+                            <h4>Social media marketing</h4>
+                            <p>It is a long established fact that a reader will be distracted by the.</p>
+                        </div>
+                    </div>
+
+                    <div class="seo-card d-flex align-items-center gap-4 mt-4 mb-4 ps-4">
+                        <img src="./public/assets/svg/seo/seo2.svg" alt="seo2">
+                        <div class="seo-card-text">
+                            <h4>Email marketing</h4>
+                            <p>It is a long established fact that a reader will be distracted by the.</p>
+                        </div>
+                    </div>
+
+                    <div class="seo-card d-flex align-items-center gap-4 ps-4">
+                        <img src="./public/assets/svg/seo/seo3.svg" alt="seo3">
+                        <div class="seo-card-text">
+                            <h4>SEO optimization</h4>
+                            <p>It is a long established fact that a reader will be distracted by the.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="analytic-outer-container">
+            <div class="analytic-container p-4 d-flex justify-content-center text-color-grey row">
+                <div class="analytic-box red-dot client-box d-flex flex-column align-items-center col-12 col-md-3">
+                    <div class="fw-bold lg-text">86</div>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="analytic-box green-dot project-box d-flex flex-column align-items-center col-12 col-md-3">
+                    <div class="fw-bold lg-text">118</div>
+                    <p>Project Done</p>
+                </div>
+                <div
+                    class="analytic-box yellow-dot experience-box d-flex flex-column align-items-center col-12 col-md-3">
+                    <div class="fw-bold lg-text">6+</div>
+                    <p>Years of Experience</p>
+                </div>
+                <div class="analytic-box award-box dot d-flex flex-column align-items-center col-12 col-md-3">
+                    <div class="fw-bold lg-text">14</div>
+                    <p>National Awards</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid py-5">
+        <div class="check-speed-container px-5 row">
+            <div class="check-speed-content-box col-12 col-lg-7 justify-content-center">
+
+                <h2>Check Your Website <span class="text-color-purple">Speed</span></h2>
+                <p>It is a long established fact that a reader will be distracted by the readable content .It is a
+                    long
+                    established fact that a reader .It is a long.</p>
+
+                <form>
+                    <div class="form-row d-flex">
+                        <div class="input-group h-100">
+                            <input class="h4-text" type="text" placeholder="Web URL">
+                            <input class="h4-text input-right" type="text" placeholder="Email Address">
+                            <button type="submit"
+                                class="btn btn-primary custom-yellow border-0 rounded-2 ms-4 h4-text">Submit</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="check-speed-image-box col-12 col-lg-5">
+                <img class="img-fluid d-none d-lg-flex " src="./public/assets/images/speed.png"
+                    alt="speed-section-image">
+            </div>
+        </div>
+    </div>
+
+    <div class="plans-container px-5 py-5 d-flex flex-column justify-content-center align-items-center">
+        <h2 class="fw-medium">Our Plans</h2>
+        <p>Choose the right SEO for you</p>
+
+        <div class="plans-card-container row g-5">
+            <div class="col-12 col-md-4">
+                <div class="plan-card">
+                    <h4 class="text-color-purple">Plus</h4>
+                    <h2 class="pt-4 pb-4"><span class="fs-6 dollar">$</span>46/<span class="fs-6">month</span></h2>
+                    <p>408GB Bandwidth</p>
+                    <p>Business & Finance Analysing</p>
+                    <p>24 Hour Support</p>
+                    <p>Customer Management</p>
+                    <button class="btn btn-primary mt-4 mb-4">Get Started</button>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="plan-card">
+                    <h4 class="text-color-purple">Intermediate</h4>
+                    <h2 class="pt-4 pb-4"><span class="fs-6 dollar">$</span>66/<span class="fs-6">month</span></h2>
+                    <p>408GB Bandwidth</p>
+                    <p>Business & Finance Analysing</p>
+                    <p>24 Hour Support</p>
+                    <p>Customer Management</p>
+                    <button class="btn btn-primary mt-4 mb-4">Get Started</button>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="plan-card">
+                    <h4 class="text-color-purple">Advanced</h4>
+                    <h2 class="pt-4 pb-4"><span class="fs-6 dollar">$</span>86/<span class="fs-6">month</span></h2>
+                    <p>408GB Bandwidth</p>
+                    <p>Business & Finance Analysing</p>
+                    <p>24 Hour Support</p>
+                    <p>Customer Management</p>
+                    <button class="btn btn-primary mt-4 mb-4">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid py-5">
+        <div class="expert-team-container d-flex flex-column justify-content-center align-items-center gap-2">
+            <h2 class="text-capitalize">our expert team <span class="text-color-purple">members</span></h2>
+            <p class="expert-team-header-p">It is a long established fact that a reader will be distracted by the readable content .It is a long
+                established fact that a reader </p>
+
+            <div class="expert-team-box row pb-5 g-3">
+                <div class="col-12 col-md-3">
+                    <div class="expert-team-card d-flex flex-column justify-content-center align-items-center">
+                        <img class="m-2 expert-image" src="./public/assets/images/expert/mem1.png" alt="expert-img1">
+                        <h4>Muriel Whee</h4>
+                        <p class="sm-text">Marketing Manager</p>
+                        <div class="connect-expert-box d-flex justify-content-evenly align-items-between pt-2 w-100">
+                            <img src="./public/assets/svg/media/google.svg" alt="google">
+                            <img src="./public/assets/svg/media/Instagram.svg" alt="instagram">
+                            <img src="./public/assets/svg/media/Twitter.svg" alt="Twitter">
+                            <img src="./public/assets/svg/media/Facebook.svg" alt="facebook">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <div class="expert-team-card d-flex flex-column justify-content-between align-items-center">
+                        <img class="m-2 expert-image" src="./public/assets/images/expert/mem2.png" alt="expert-img2">
+                        <h4>John Doe</h4>
+                        <p class="sm-text">Marketing Manager</p>
+                        <div class="connect-expert-box d-flex justify-content-evenly align-items-center pt-2 w-100">
+                            <img src="./public/assets/svg/media/google.svg" alt="google">
+                            <img src="./public/assets/svg/media/Instagram.svg" alt="instagram">
+                            <img src="./public/assets/svg/media/Twitter.svg" alt="Twitter">
+                            <img src="./public/assets/svg/media/Facebook.svg" alt="facebook">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <div class="expert-team-card d-flex flex-column justify-content-between align-items-center">
+                        <img class=" m-2 expert-image" src="./public/assets/images/expert/mem3.png" alt="expert-img3">
+                        <h4>Clay Porter</h4>
+                        <p class="sm-text">Marketing Manager</p>
+                        <div class="connect-expert-box d-flex justify-content-evenly align-items-center pt-2 w-100">
+                            <img src="./public/assets/svg/media/google.svg" alt="google">
+                            <img src="./public/assets/svg/media/Instagram.svg" alt="instagram">
+                            <img src="./public/assets/svg/media/Twitter.svg" alt="Twitter">
+                            <img src="./public/assets/svg/media/Facebook.svg" alt="facebook">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <div class="expert-team-card d-flex flex-column justify-content-center align-items-center">
+                        <img class="m-2 expert-image" src="./public/assets/images/expert/mem4.png" alt="expert-img4">
+                        <h4>Doug Norm</h4>
+                        <p class="sm-text">Marketing Manager</p>
+                        <div class="connect-expert-box d-flex justify-content-evenly align-items-center pt-2 w-100">
+                            <img src="./public/assets/svg/media/google.svg" alt="google">
+                            <img src="./public/assets/svg/media/Instagram.svg" alt="instagram">
+                            <img src="./public/assets/svg/media/Twitter.svg" alt="Twitter">
+                            <img src="./public/assets/svg/media/Facebook.svg" alt="facebook">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="testimonials-section stats-bg pt-lg-5">
+            <h2 class="section-title text-center">Our Clients Say</h2>
+            <p class="section-subtitle text-center">It is a long established fact that a reader will be distracted
+                <br /> by
+                the
+                readable content .It is a
+            </p>
+
+            <div class="marquee-wrapper">
+                <div class="marquee-container">
+                    <div class="testimonial-card">
+                        <div class="card-content">
+                            <p class="testimonial-text">
+                                It is a long established fact that a reader will be
+                                distracted by the readable content. It is a long
+                                established fact that a reader
+                            </p>
+                            <div class="client-info">
+                                <div class="client-avatar">
+                                    <img src="./public/assets/images/corousel/review1.png" alt="Clay Porter"
+                                        class="rounded-circle">
+                                </div>
+                                <div class="client-details">
+                                    <h6 class="client-name">Clay Porter</h6>
+                                    <p class="client-title">Copywriter</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-content">
+                            <p class="testimonial-text">
+                                It is a long established fact that a reader will be
+                                distracted by the readable content. It is a long
+                                established fact that a reader
+                            </p>
+                            <div class="client-info">
+                                <div class="client-avatar">
+                                    <img src="./public/assets/images/corousel/review2.png" alt="Clay Porter"
+                                        class="rounded-circle">
+                                </div>
+                                <div class="client-details">
+                                    <h6 class="client-name">John Doey</h6>
+                                    <p class="client-title">Ship Builder</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-content">
+                            <p class="testimonial-text">
+                                It is a long established fact that a reader will be
+                                distracted by the readable content. It is a long
+                                established fact that a reader
+                            </p>
+                            <div class="client-info">
+                                <div class="client-avatar">
+                                    <img src="./public/assets/images/corousel/review3.png" alt="Clay Porter"
+                                        class="rounded-circle">
+                                </div>
+                                <div class="client-details">
+                                    <h6 class="client-name">Clay Porter</h6>
+                                    <p class="client-title">Copywriter</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-content">
+                            <p class="testimonial-text">
+                                It is a long established fact that a reader will be
+                                distracted by the readable content. It is a long
+                                established fact that a reader
+                            </p>
+                            <div class="client-info">
+                                <div class="client-avatar">
+                                    <img src="./public/assets/images/corousel/review4.png" alt="Clay Porter"
+                                        class="rounded-circle">
+                                </div>
+                                <div class="client-details">
+                                    <h6 class="client-name">Clay Porter</h6>
+                                    <p class="client-title">Copywriter</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-content">
+                            <p class="testimonial-text">
+                                It is a long established fact that a reader will be
+                                distracted by the readable content. It is a long
+                                established fact that a reader
+                            </p>
+                            <div class="client-info">
+                                <div class="client-avatar">
+                                    <img src="./public/assets/images/corousel/review1.png" alt="Clay Porter"
+                                        class="rounded-circle">
+                                </div>
+                                <div class="client-details">
+                                    <h6 class="client-name">Clay Porter</h6>
+                                    <p class="client-title">Copywriter</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="card-content">
+                            <p class="testimonial-text">
+                                It is a long established fact that a reader will be
+                                distracted by the readable content. It is a long
+                                established fact that a reader
+                            </p>
+                            <div class="client-info">
+                                <div class="client-avatar">
+                                    <img src="./public/assets/images/corousel/review2.png" alt="Clay Porter"
+                                        class="rounded-circle">
+                                </div>
+                                <div class="client-details">
+                                    <h6 class="client-name">Clay Porter</h6>
+                                    <p class="client-title">Copywriter</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination-dots d-flex justify-content-center mt-4">
+                <span class="dot"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+    </section>
+
+    <div class="container-fluid d-flex justify-content-center">
+        <div class="subscribe-container w-75 d-flex flex-column align-items-center">
+            <h2>Subscribe & find the perfect Cosmetics</h2>
+            <p>Enter your email and get updated new products & news</p>
+
+            <form id="subscribe-form" action="/">
+                <div class="input-group h-100 gap-3 ">
+                    <input class="h4-text rounded-1 subscribe-name" type="text" placeholder="Name">
+                    <input class="h4-text rounded-1 subscribe-email" type="text h4-text" placeholder="Email Address">
+                    <button type="submit" class="btn btn-primary border-0 h4-text rounded-1 p-3">Subscribe</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="container-fluid pt-5">
+        <footer class="d-flex flex-column justify-content-center">
+            <a class="navbar-brand h3-text fw-medium text-center m-3" href="#">nuvosa</a>
+            <ul class="d-flex justify-content-center gap-4">
+                <li><a class="h4-text fw-regular" href="/">Overview</a></li>
+                <li><a class="h4-text fw-regular" href="/">Pricing</a></li>
+                <li><a class="h4-text fw-regular" href="/">Careers</a></li>
+                <li><a class="h4-text fw-regular" href="/">Help</a></li>
+                <li><a class="h4-text fw-regular" href="/">Privacy</a></li>
+            </ul>
+
+            <div class="bottom-line d-flex justify-content-between align-items-center">
+                <div class="bottom-line-left">
+                    <p>Copyright © 2023 nuvosa, All rights reserved.</p>
+                </div>
+                <div class="bottom-line-right">
+                    <p>Terms of use</p>
+                    <p>copyright & trademark</p>
+                    <p>Policy</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="popup-container">
+        <div class="popup d-flex justify-content-center align-items-center">
+            <div class="message"></div>
+        </div>
+    </div>
+
+</body>
+
+</html>
